@@ -38,7 +38,7 @@ cuda12 = [
 # convolutions on them, so pin the last cuDNN that can.
 cuda12-pascal = [
     "jax[cuda12]>=0.12.1",
-    "nvidia-cudnn-cu12==9.10.2.21",
+    "nvidia-cudnn-cu12==9.29.0.40",
 ]
 openspiel = [
     "open-spiel>=2.0.2",
